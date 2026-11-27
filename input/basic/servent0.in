@@ -1,0 +1,7 @@
+pause 7000
+info
+list_item p1 Phone 2
+pause 6000
+list_item p2 Laptop 2
+pause 6000
+stop

@@ -1,0 +1,4 @@
+pause 11000
+buy p3 1
+pause 6000
+stop

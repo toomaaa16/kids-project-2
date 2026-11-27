@@ -1,0 +1,4 @@
+pause 7000
+list_item p3 Mouse 1
+pause 12000
+stop

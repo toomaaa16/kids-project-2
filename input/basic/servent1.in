@@ -1,0 +1,7 @@
+pause 11000
+info
+search Phone
+pause 2000
+buy p1 1
+pause 7000
+stop

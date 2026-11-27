@@ -1,0 +1,4 @@
+pause 33000
+search Keyboard
+pause 5000
+stop

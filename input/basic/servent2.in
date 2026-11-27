@@ -1,0 +1,7 @@
+pause 9000
+info
+subscribe localhost:1100
+pause 7000
+search Laptop
+pause 5000
+stop
